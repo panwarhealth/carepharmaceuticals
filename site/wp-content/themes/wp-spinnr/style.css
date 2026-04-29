@@ -1,0 +1,151 @@
+/*
+Theme Name: WP Spinnr
+Author: The Business Success Theme
+Author URI: https://tbstdigital.com.au
+Description: A Wordpress theme for enterprise grade businesses actively enhancing their online portfolio. This theme connects to the TBST spinnr.io system - but can also operate independently.
+Version: 2.2.13
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wp-spinnr
+Tags: blog, custom-menu, featured-images, threaded-comments, translation-ready, right-sidebar, custom-background, e-commerce, theme-options, sticky-post, full-width-template
+*/
+
+/* ------------------------------------------
+     header sytles
+------------------------------------------ */
+
+.navbar-logo {
+    max-width: 190px;
+}
+.navbar-side {
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    transform: translateX(-100%);
+    transition: 0.2s ease background-color, 0s linear transform 0.2s;
+}
+.navbar-side .navbar-side-content {
+    padding: 15px;
+    padding-bottom: 30px;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: 0.2s ease transform;
+    overflow-y: auto;
+}
+.navbar-side .navbar-side-content .nav-link {
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+.navbar-side .navbar-side-content .dropdown-menu {
+    position: relative !important;
+    transform: none !important;
+    margin: 0;
+    border: none;
+    background: none;
+}
+.navbar-side .navbar-side-content .dropdown-menu .dropdown-item {
+    font-size: 1.5rem;
+}
+@media (min-width: 576px) {
+    .navbar-side .navbar-side-content {
+        max-width: 40%;
+    }
+}
+@media (min-width: 768px) {
+    .navbar-side .navbar-side-content {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+@media (min-width: 992px) {
+    .navbar-side .navbar-side-content {
+        padding-top: 30px;
+    }
+}
+.navbar-side .navbar-side-close {
+    display: block;
+    margin-left: -5px;
+    font-size: 1.75rem;
+}
+.navbar-side.show {
+    transform: translateX(0);
+    background-color: rgba(0, 0, 0, 0.1);
+    transition: 0.2s ease background-color, 0s linear transform 0s;
+}
+.navbar-side.show .navbar-side-content {
+    transform: translateX(0);
+}
+@media (min-width: 768px) {
+    .menu-item.menu-item-has-children.dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+    .navbar-nav > .menu-item {
+        position: relative;
+    }
+    .navbar-nav .dropdown-menu{
+        margin: 0;
+    }
+}
+
+/* ------------------------------------------
+     woocommerce
+------------------------------------------ */
+.woocommerce form .form-row .input-text{
+    display:block;
+    width:100%;
+    border-width:1px;
+    padding:.625rem
+}
+.woocommerce ul.products li.product .add_to_cart_button{
+    margin-right:1rem;
+    --tw-bg-opacity:1;
+    background-color:rgba(0,0,0,var(--tw-bg-opacity))
+}
+.woocommerce .woocommerce-Button,.woocommerce a.button.alt,.woocommerce button.button,.woocommerce button.button.alt,.woocommerce button.button.alt.disabled{
+    display:inline-flex;
+    align-items:center;
+    --tw-bg-opacity:1;
+    background-color:rgba(0,0,0,var(--tw-bg-opacity))
+}
+.woocommerce .woocommerce-Button:hover,.woocommerce a.button.alt:hover,.woocommerce button.button.alt.disabled:hover,.woocommerce button.button.alt:hover,.woocommerce button.button:hover{
+    --tw-bg-opacity:1;
+    background-color:rgba(0,0,0,var(--tw-bg-opacity))
+}
+.woocommerce .woocommerce-Button,.woocommerce a.button.alt,.woocommerce button.button,.woocommerce button.button.alt,.woocommerce button.button.alt.disabled{
+    padding:.75rem 2.25rem;
+    text-align:center;
+    font-family:Ubuntu,sans-serif;
+    font-size:1rem;
+    font-weight:700;
+    --tw-text-opacity:1;
+    color:rgba(242,242,232,var(--tw-text-opacity))
+}
+.woocommerce .woocommerce-Button:hover,.woocommerce a.button.alt:hover,.woocommerce button.button.alt.disabled:hover,.woocommerce button.button.alt:hover,.woocommerce button.button:hover{
+    --tw-text-opacity:1;
+    color:rgba(242,242,232,var(--tw-text-opacity));
+    --tw-text-opacity:0.75;
+    opacity:.75
+}
+.woocommerce #payment #place_order{
+    width:100%;
+    display:block;
+    font-size:1.25rem;
+    padding-top:.85rem;
+    padding-bottom:.85rem
+}
+.woocommerce .quantity .qty{
+    padding:.5rem .25rem
+}
+.woocommerce-cart .wc-proceed-to-checkout a.checkout-button{
+    width:100%;
+    display:block;
+    font-size:1.25rem;
+    padding-top:.85rem;
+    padding-bottom:.85rem
+}
+.woocommerce-page #content table.cart td.actions .input-text{
+    width:auto
+}

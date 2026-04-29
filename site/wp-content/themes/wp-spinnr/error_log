@@ -1,0 +1,16 @@
+[22-Dec-2022 05:02:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php on line 15
+[22-Dec-2022 17:30:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php on line 15
+[28-Dec-2022 17:45:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php on line 15
+[03-Jan-2023 17:31:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/sh10601/public_html/wp-content/themes/wp-spinnr/index.php on line 15
